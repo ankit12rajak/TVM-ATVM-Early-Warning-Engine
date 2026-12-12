@@ -1,0 +1,15 @@
+fastapi==0.115.*
+uvicorn[standard]
+pymongo>=4.10
+pydantic>=2.9
+python-multipart
+numpy
+pandas
+scikit-learn
+lightgbm
+drain3
+lifelines
+sentence-transformers
+torch
+pytest
+httpx

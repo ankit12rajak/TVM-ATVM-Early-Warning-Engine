@@ -1,0 +1,68 @@
+{
+  "trained_at": "2026-12-12T05:47:12.734997+00:00",
+  "data_now": "2026-12-12T05:46:38.270000+00:00",
+  "feature_rows": 180670,
+  "failure_model": {
+    "train_rows": 109314,
+    "test_rows": 42485,
+    "test_positive_rate": 0.0351,
+    "roc_auc": 0.9402,
+    "pr_auc": 0.8248,
+    "threshold": 0.4,
+    "precision": 0.9141,
+    "recall": 0.721,
+    "failures_in_test": 279,
+    "failures_warned": 243,
+    "failure_catch_rate": 0.871,
+    "median_lead_days": 4.84
+  },
+  "feature_importance": {
+    "warn_3d": 172875.5,
+    "days_since_repair": 30393.3,
+    "trend_3d": 18033.1,
+    "txn_fail_rate_1d": 12939.8,
+    "comp_id": 12279.8,
+    "trend_1d": 8541.9,
+    "latency_1d": 6301.9,
+    "age_years": 6033.7,
+    "latency_trend": 5402.0,
+    "cnt_30d": 4464.2
+  },
+  "deeplog": {
+    "vocab": 59,
+    "windows": 257724,
+    "final_loss": 3.5036,
+    "baseline_miss_rate": 0.7542
+  },
+  "life_model": {
+    "PRINTER": {
+      "scale_days": 138.5,
+      "shape": 1.78
+    },
+    "COIN_HOPPER": {
+      "scale_days": 141.6,
+      "shape": 1.93
+    },
+    "NOTE_ACCEPTOR": {
+      "scale_days": 144.1,
+      "shape": 2.14
+    },
+    "CARD_READER": {
+      "scale_days": 172.0,
+      "shape": 2.9
+    },
+    "TOUCHSCREEN": {
+      "scale_days": 632.8,
+      "shape": 2.0
+    },
+    "NETWORK": {
+      "scale_days": 152.9,
+      "shape": 2.41
+    },
+    "POWER": {
+      "scale_days": 228.4,
+      "shape": 2.59
+    }
+  },
+  "train_seconds": 188.0
+}

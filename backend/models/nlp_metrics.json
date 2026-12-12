@@ -1,0 +1,7 @@
+{
+  "templates_total": 77,
+  "templates_with_code": 77,
+  "template_code_purity": 1.0,
+  "unseen_template_accuracy": 0.9351,
+  "embedder": "transformer:all-MiniLM-L6-v2"
+}
